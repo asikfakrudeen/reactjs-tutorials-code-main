@@ -4,14 +4,13 @@ import  Content  from "./components/Content"
 
 function App() {
 
-  let user = "Kesavan"
+  let user = "Guest"
 
-  
   return (
     <div className="app">
       <Header  user = {user} />
       <Content/>
-      <Footer user = "Murugesan"/>
+      <Footer user = "Guest"/>
     </div>
   )
 }
