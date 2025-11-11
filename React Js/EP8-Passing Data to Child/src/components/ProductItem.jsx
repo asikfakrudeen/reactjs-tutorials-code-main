@@ -1,13 +1,10 @@
-import React from 'react'
 import ProductDetails from './ProductDetails';
 
-const ProductItem = ( {product} ) => {
+const ProductItem = (props) => {
 
-    // console.log( props );  
-    // let {product} = props
-    // console.log( product );
+    // Destructuring //
+    let {product} = props
     
-
   return (
     <div>
         <h1> Displaying Product Items </h1>

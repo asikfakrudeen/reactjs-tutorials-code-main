@@ -1,7 +1,9 @@
-import React from 'react'
 import PropTypes from 'prop-types'
 
-const ProductDetails = ({ deepName = "SAMSUNG", deepPrice = 2000, deepDescription = "12GB RAM with 240GB" }) => {
+const ProductDetails = (props) => {
+
+  // Destructuring //
+  let { deepName = "SAMSUNG", deepPrice = 2000, deepDescription = "12GB RAM with 240GB" } = props;
     
   return (
     <section>
@@ -14,14 +16,15 @@ const ProductDetails = ({ deepName = "SAMSUNG", deepPrice = 2000, deepDescriptio
 
 export default ProductDetails
 
+// Validating props through PropTypes //
+ProductDetails.propTypes = {
+    deepName : PropTypes.string.isRequired,
+    deepPrice : PropTypes.number.isRequired,
+    deepDescription : PropTypes.string.isRequired
+
 // ProductDetails.defaultProps = {
 //     deepName : "SAMSUNG",
 //     deepPrice : 2000,
 //     deepDescription : "12GB RAM with 240GB"
 // }
-
-ProductDetails.propTypes = {
-    deepName : PropTypes.string.isRequired,
-    deepPrice : PropTypes.number.isRequired,
-    deepDescription : PropTypes.string.isRequired
 }

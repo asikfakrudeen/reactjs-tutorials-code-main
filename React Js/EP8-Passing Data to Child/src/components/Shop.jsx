@@ -3,16 +3,18 @@ import ProductItem from "./ProductItem";
 
 const Shop = () => {
 
-  let [product, setproduct] = useState({
+  let initialState = {
     name: "iPhone7",
     price: 10000,
     description: "8GB RAM with 128GB",
-  });
+  }
+
+  let [product, setproduct] = useState(initialState);
 
   return (
     <div>
       <h1> Welcome to My Shop </h1>
-      <ProductItem product = { product } />
+      <ProductItem product = {product} />
     </div>
   );
 };
